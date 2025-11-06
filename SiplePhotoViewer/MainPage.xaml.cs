@@ -33,6 +33,5 @@ public partial class MainPage : ContentPage
         
             ((CollectionView)sender).SelectedItem = null;
         }
-
     }
 }
